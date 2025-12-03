@@ -1,3 +1,4 @@
+# Interview Questions
 ### 1. What is TypeScript, and how is it different from JavaScript?
 
 => TypeScript is a superset of JavaScript that adds static types, interfaces, generics and type checking during development. TS compiles to JS
